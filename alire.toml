@@ -16,9 +16,6 @@ generate_ada = false
 generate_c = false
 generate_gpr = false
 
-[environment]
-XTENSA_GNU_CONFIG.set = "${CRATE_ROOT}/xtensa-dynconfig/xtensa_esp32s3.so"
-
 [[actions]]
 type = "pre-build"
 command = ["bash", "./scripts/setup.sh"]
